@@ -34,8 +34,6 @@ The project is built entirely in **standard C++** without external library depen
 
 ```bash
 ├── 22i-1978_22i-1891_22i_1931_B.cpp  # Main routing logic & application entry point
-├── input.txt                          # Input test-case file containing grid & order info
-├── output_debug.txt                   # Output file showing the optimized route times
 ├── .gitignore                         # Standard ignores for C++ builds & IDEs
 └── README.md                          # Project documentation
 ```
